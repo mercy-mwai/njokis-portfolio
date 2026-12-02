@@ -46,3 +46,6 @@ next-env.d.ts
 .vercel
 
 
+node_modules/
+dist/
+.env
