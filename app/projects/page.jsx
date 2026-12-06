@@ -1,7 +1,7 @@
 "use client";
 import Banner from "../../components/Banner";
 import React from "react";
-import Contact from '../contact/page';
+// import Contact from '../contact/page';
 import { motion } from 'framer-motion';
 
 
@@ -28,20 +28,7 @@ const Projects = () => {
       github: "https://github.com/mercy-mwai/e-commerce",
       demo: "https://e-commerce-1b015.web.app/",
     },
-    {
-      title: "World Clock",
-      description: "A world clock built using Html,CSS and JavaScript.",
-      image: "/assets/images/clock.png",
-      github: "https://github.com/mercy-mwai/World-clock",
-      demo: "https://world-clock-mocha.vercel.app/",
-    },
-    {
-      title: "Weather App",
-      description: "A Weather App built using Html,CSS and JavaScript.",
-      image: "/assets/images/weather.png",
-      github: "https://github.com/mercy-mwai/Weather-App-2",
-      demo: "https://weather-app-2-tau-pearl.vercel.app/",
-    },
+    
   ];
 
   return (
@@ -88,7 +75,7 @@ const Projects = () => {
           </div>
         ))}
       </div>
-     <Contact />
+     {/* <Contact /> */}
       
     </Banner>
   );

@@ -3,50 +3,86 @@ import Image from 'next/image'
 import Projects from '../projects/page';
 
 
+// const skills = [
+//   {
+//     category: "Programming Languages",
+//     items: [
+//       { src: "/assets/icons/javascript.svg", alt: "JavaScript" },
+//       { src: "/assets/icons/python.svg", alt: "Python" },
+//     ],
+//   },
+//   {
+//     category: "Frontend Development",
+//     items: [
+//       { src: "/assets/icons/html.svg", alt: "HTML" },
+//       { src: "/assets/icons/css.svg", alt: "CSS" },
+//       { src: "/assets/icons/tailwind.svg", alt: "Tailwind CSS" },
+//       { src: "/assets/icons/react.svg", alt: "React" },
+//       { src: "/assets/icons/nextjs.svg", alt: "Next.js" },
+//     ],
+//   },
+//   {
+//     category: "Backend Development",
+//     items: [
+//       { src: "/assets/icons/node-js.svg", alt: "Node.js" },
+//       { src: "/assets/icons/Express JS.svg", alt: "Express.js" },
+//       { src: "/assets/icons/restapi.svg", alt: "REST API" },
+//     ],
+//   },
+//   {
+//     category: "Databases",
+//     items: [
+//       { src: "/assets/icons/mongodb.svg", alt: "MongoDB" },
+//       { src: "/assets/icons/mysql.svg", alt: "MySQL" },
+//       { src: "/assets/icons/firebase.svg", alt: "Firebase" },
+//       { src: "/assets/icons/postgresql.svg", alt: "PostgreSQL" },
+//     ],
+//   },
+//   {
+//     category: "Tools",
+//     items: [
+//       { src: "/assets/icons/git.svg", alt: "Git" },
+//       { src: "/assets/icons/github.svg", alt: "GitHub" },
+//     ],
+//   },
+// ];
 const skills = [
   {
-    category: "Programming Languages",
+    category: "Backend & APIs",
+    items: [
+      { src: "/assets/icons/php.svg", alt: "PHP" },
+      { src: "/assets/icons/laravel.svg", alt: "Laravel" },
+      { src: "/assets/icons/node-js.svg", alt: "Node.js" },
+      { src: "/assets/icons/restapi.svg", alt: "REST APIs" },
+    ],
+  },
+  {
+    category: "Databases & Caching",
+    items: [
+      { src: "/assets/icons/postgresql.svg", alt: "PostgreSQL" },
+      { src: "/assets/icons/mysql.svg", alt: "MySQL" },
+      { src: "/assets/icons/mongodb.svg", alt: "MongoDB" },
+    ],
+  },
+  {
+    category: "Languages",
     items: [
       { src: "/assets/icons/javascript.svg", alt: "JavaScript" },
+      { src: "/assets/icons/typescript.svg", alt: "TypeScript" },
       { src: "/assets/icons/python.svg", alt: "Python" },
+      { src: "/assets/icons/java.jpg", alt: "Java" },
     ],
   },
   {
-    category: "Frontend Development",
-    items: [
-      { src: "/assets/icons/html.svg", alt: "HTML" },
-      { src: "/assets/icons/css.svg", alt: "CSS" },
-      { src: "/assets/icons/tailwind.svg", alt: "Tailwind CSS" },
-      { src: "/assets/icons/react.svg", alt: "React" },
-      { src: "/assets/icons/nextjs.svg", alt: "Next.js" },
-    ],
-  },
-  {
-    category: "Backend Development",
-    items: [
-      { src: "/assets/icons/node-js.svg", alt: "Node.js" },
-      { src: "/assets/icons/Express JS.svg", alt: "Express.js" },
-      { src: "/assets/icons/restapi.svg", alt: "REST API" },
-    ],
-  },
-  {
-    category: "Databases",
-    items: [
-      { src: "/assets/icons/mongodb.svg", alt: "MongoDB" },
-      { src: "/assets/icons/mysql.svg", alt: "MySQL" },
-      { src: "/assets/icons/firebase.svg", alt: "Firebase" },
-      { src: "/assets/icons/postgresql.svg", alt: "PostgreSQL" },
-    ],
-  },
-  {
-    category: "Tools",
+    category: "Cloud, DevOps & Workflow",
     items: [
       { src: "/assets/icons/git.svg", alt: "Git" },
       { src: "/assets/icons/github.svg", alt: "GitHub" },
+      { src: "/assets/icons/docker.svg", alt: "Docker" },
+      { src: "/assets/icons/linux.webp", alt: "Linux" },
     ],
   },
 ];
-
 const SkillSection = () => {
   return (
     <Banner className="bg-black/10 text-white px-6 py-20  md:px-20 ">
@@ -88,3 +124,4 @@ const SkillSection = () => {
 };
 
 export default SkillSection;
+
