@@ -37,7 +37,7 @@ const Home = () => {
   };
   return (
     <Banner>
-      {/* Nav */}
+     
       <Nav />
       {/* Content */}
       <div className="relative z-20 text-white pt-20 sm:pt-24 md:pt-32 lg:pt-60 px-6 sm:px-10 md:px-20">
