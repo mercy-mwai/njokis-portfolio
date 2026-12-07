@@ -9,8 +9,7 @@ import {
   FaEnvelope,
   FaPhone,
 } from "react-icons/fa";
-import Banner from "../../components/Banner";
-import Footer from "../../components/Footer";
+
 
 const contactLinks = [
   { href: "mailto:mercyneemam@gmail.com", icon: <FaEnvelope />, label: "mercyneemam@gmail.com" },
@@ -70,8 +69,8 @@ const Contact = () => {
   };
 
   return (
-    <Banner>
-      <Nav />
+  
+   
 
       <section className="bg-black/10 text-white px-6 py-16 md:px-20 min-h-screen">
         <motion.h1
@@ -181,10 +180,7 @@ const Contact = () => {
             </div>
           </div>
         </div>
-
-        <Footer />
       </section>
-    </Banner>
   );
 };
 
