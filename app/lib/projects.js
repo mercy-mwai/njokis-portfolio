@@ -1,8 +1,3 @@
-"use client";
-import Banner from "../../components/Banner";
-import React from "react";
-import { motion } from "framer-motion";
-
 export const projects = [
   {
     title: "Portfolio Website",
@@ -77,104 +72,13 @@ export const projects = [
       "Needed a dedicated space to organize daily reflections, plan study sessions, and track personal growth instead of scattering notes across tools.",
     built:
       "Built the dashboard interface with daily, weekly, and monthly entry counters along with navigation for My Journal, Study Planner, and Archive.",
-    stack: ["Next.js", "Tailwind CSS", "TypeScript"],
+    stack: ["Next.js", "Laravel", "Tailwind CSS", "TypeScript"],
     highlight:
       "Resolved date-based entry query parameters and type mismatches across the dashboard data-fetching layer.",
-    tags: ["Next.js", "Tailwind CSS", "Laravel", "In Progress"],
-    screenshot: "/assets/images/digital sanctuary.jpeg",
+    tags: ["Next.js", "Laravel", "Tailwind CSS", "In Progress"],
+    // Renamed: no spaces in file names
+    screenshot: "/assets/images/digital-sanctuary.jpeg",
     github: "https://github.com/mercy-mwai/diary-of-njoki",
     demo: null,
   },
 ];
-
-function Projects() {
-  return (
-    <Banner className="py-20">
-      <motion.h1
-        className="font-bold text-4xl pt-20 text-gray-300 text-center hover:text-amber-400"
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, ease: "easeInOut" }}
-      >
-        A SMALL SECTION OF {""}
-        <span className="text-purple-400 text-4xl">MY RECENT PROJECTS</span>
-      </motion.h1>
-
-      <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-4 mt-10">
-        {projects.map((project, index) => (
-          <div key={index} className="bg-gray-800 p-4 rounded-lg shadow-lg">
-            <img
-              src={project.screenshot}
-              alt={`${project.title} screenshot`}
-              className="w-full h-60 object-cover rounded-lg mb-4"
-            />
-
-            <div className="flex items-center justify-between gap-2">
-              <h2 className="text-xl font-semibold text-gray-200">
-                {project.title}
-              </h2>
-              {project.status && (
-                <span className="text-xs px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300">
-                  {project.status}
-                </span>
-              )}
-            </div>
-
-            <p className="text-gray-300 mt-1">{project.description}</p>
-
-            <p className="text-sm text-gray-400 mt-3">
-              <span className="font-semibold text-gray-200">Problem:</span>{" "}
-              {project.problem}
-            </p>
-            <p className="text-sm text-gray-400 mt-1">
-              <span className="font-semibold text-gray-200">What I built:</span>{" "}
-              {project.built}
-            </p>
-            <p className="text-sm text-gray-400 mt-1">
-              <span className="font-semibold text-gray-200">Highlight:</span>{" "}
-              {project.highlight}
-            </p>
-
-            <div className="flex flex-wrap gap-2 mt-3">
-              {project.tags.map((tag) => (
-                <span
-                  key={tag}
-                  className="text-xs px-2.5 py-1 rounded-full bg-gray-700 text-purple-300"
-                >
-                  {tag}
-                </span>
-              ))}
-            </div>
-
-            <div className="flex justify-between items-center mt-4">
-              {project.github && (
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-purple-400 hover:underline"
-                >
-                  GitHub
-                </a>
-              )}
-              {project.demo ? (
-                <a
-                  href={project.demo}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-purple-400 hover:underline"
-                >
-                  Live Demo
-                </a>
-              ) : (
-                <span className="text-xs text-gray-500">Demo coming soon</span>
-              )}
-            </div>
-          </div>
-        ))}
-      </div>
-    </Banner>
-  );
-}
-
-export default Projects;
