@@ -72,7 +72,7 @@ const Contact = () => {
   
    
 
-      <section className="bg-black/10 text-white px-6 py-16 md:px-20 min-h-screen">
+      <section className="bg-black/10 text-white px-6 py-16 md:px-20 min-h-screen" id="contact">
         <motion.h1
           className="text-3xl sm:text-4xl font-bold mb-8 text-center pt-20"
           initial={{ scale: 0 }}

@@ -76,8 +76,7 @@ export const projects = [
     highlight:
       "Resolved date-based entry query parameters and type mismatches across the dashboard data-fetching layer.",
     tags: ["Next.js", "Laravel", "Tailwind CSS", "In Progress"],
-    // Renamed: no spaces in file names
-    screenshot: "/assets/images/digital-sanctuary.jpeg",
+    screenshot: "/assets/images/digital sanctuary.jpeg",
     github: "https://github.com/mercy-mwai/diary-of-njoki",
     demo: null,
   },
